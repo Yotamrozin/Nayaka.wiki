@@ -1,0 +1,1 @@
+The keypress has to build the texture. An accumulation of keypresses does not act the same as a single keypress. The interpolation of the keypresses has to change around (gradually) at certain thresholds.
